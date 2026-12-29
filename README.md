@@ -2,11 +2,11 @@
 
 🎓 **Computer Science and Engineering Graduate** | 🔐 **Cybersecurity Enthusiast**
 
-I'm a CSE graduate with an interest in cybersecurity and software development. I'm currently building my knowledge of information security, networking, and web application security through hands-on learning and practical labs.
+I'm a CSE graduate interested in cybersecurity and software development. I'm building my knowledge of information security, networking, and web application security through hands-on learning and practical labs.
 
 ## 🛠️ Skills & Tools
 
-- **Programming & Data:** Python, Java, SQL
+- **Programming:** Python, Java, SQL
 - **Cybersecurity:** Web application security, vulnerability assessment, penetration-testing fundamentals
 - **Tools:** Kali Linux, Burp Suite, Nmap, Git
 - **Core concepts:** Computer networks, Linux, HTTP/HTTPS, OWASP web security concepts
@@ -23,12 +23,7 @@ I'm exploring and practising:
 
 ## 💻 Projects
 
-### Memory Game – Android Application
-An Android memory game project.
-
-[View project repository](https://github.com/ananthajith235/memory-game)
-
-More project write-ups and practical cybersecurity work will be added as I build and document them.
+I'm currently building and documenting practical cybersecurity projects. New projects and write-ups will be added here as they become available.
 
 ## 🌱 Currently Working On
 
