@@ -1,4 +1,4 @@
-# Hi, I'm ANANTHAJITH M 👋
+# Hi, I'm Ananthajith M 👋
 
 🎓 **Computer Science and Engineering Graduate** | 🔐 **Cybersecurity Enthusiast**
 
